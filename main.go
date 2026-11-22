@@ -35,7 +35,7 @@ import (
 const (
 	repo           = "meta-engine/metaengine-openapi-go-nethttp"
 	binaryBase     = "metaengine-openapi-go-nethttp"
-	defaultVersion = "1.0.0"
+	defaultVersion = "1.1.0"
 	versionEnv     = "METAENGINE_OPENAPI_GO_NETHTTP_VERSION"
 	baseURLEnv     = "METAENGINE_OPENAPI_GO_NETHTTP_BASE_URL"
 )
