@@ -87,6 +87,10 @@ metaengine-openapi-go-nethttp api.yaml ./client github.com/acme/api client \
 
 Generated clients take a `context.Context` and use pointers for optional fields by default.
 
+## Upgrading regenerated Microsoft Graph clients
+
+The Go generator exports six recognized OData annotation fields as `OdataType`, `OdataId`, `OdataContext`, `OdataNextLink`, `OdataCount`, and `OdataDeltaLink`. After regeneration, update callers that reference the earlier `Atodata` fields. The corresponding `@odata.*` JSON keys are preserved. Ordinary `odataId` continues to map to `OdataID`.
+
 ## License
 
 MIT
