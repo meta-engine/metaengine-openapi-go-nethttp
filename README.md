@@ -1,5 +1,19 @@
 # metaengine-openapi-go-nethttp
 
+<!-- metaengine:distribution -->
+[Package guide](https://www.metaengine.eu/packages/openapi-go-nethttp) · [Go module](https://pkg.go.dev/github.com/meta-engine/metaengine-openapi-go-nethttp) · [Native releases](https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases) · [NuGet engine](https://www.nuget.org/packages/MetaEngine.Go.OpenApi.NetHttp)
+
+## Pinned MetaEngine CLI
+
+For `openapi/go-nethttp` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
+
+```sh
+npm install --save-dev --save-exact @metaengine/cli@0.1.1
+```
+
+Use the repository-local `./node_modules/.bin/metaengine` command.
+<!-- /metaengine:distribution -->
+
 Generate idiomatic Go `net/http` clients and models from OpenAPI specifications.
 **Self-contained — no .NET runtime required.**
 
