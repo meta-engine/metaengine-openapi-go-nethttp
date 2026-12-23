@@ -19,6 +19,17 @@ Generate idiomatic Go `net/http` clients and models from OpenAPI specifications.
 
 Part of [MetaEngine](https://metaengine.eu).
 
+## Upgrading to v1.2.0
+
+Regenerate your client and change assignments for arrays of 64-bit integers from
+`[]int32` to `[]int64`. When a model offers JSON and XML, the client requests JSON.
+For structured XML-only operations, generation reports the unsupported media type.
+Provide a supported representation such as JSON or exclude those operations before
+regenerating. Raw XML strings and binary responses remain supported.
+
+Decoding a union now replaces the previous member on success. Invalid input leaves
+the previous value intact, so check the decoding error before using the result.
+
 ## Install
 
 **go install**
@@ -81,6 +92,7 @@ metaengine-openapi-go-nethttp api.yaml ./client github.com/acme/api client \
 | `--return-null-for <codes>` | Return the `ErrNullResponse` sentinel for these status codes |
 | `--return-error-for <codes>` | Return a typed `*HTTPStatusError` for these status codes |
 | `--include-tags <tags>` | Only generate operations carrying these tags (comma-separated) |
+| `--message-pack-requests` | Enable MessagePack for operations that require MessagePack request bodies (requires a MessagePack-capable engine) |
 | `--strict-validation` | Fail on OpenAPI spec violations instead of tolerating them |
 | `--clean` | Remove stale files from the output directory before writing |
 | `--verbose` | Verbose logging |
