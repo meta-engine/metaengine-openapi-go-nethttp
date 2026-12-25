@@ -19,6 +19,10 @@ Generate idiomatic Go `net/http` clients and models from OpenAPI specifications.
 
 Part of [MetaEngine](https://metaengine.eu).
 
+## v1.2.1
+
+The native generator now uses YamlDotNet 18.1.2 for OpenAPI YAML parsing. See [GHSA-r5w3-c3gf-w53h](https://github.com/advisories/GHSA-r5w3-c3gf-w53h).
+
 ## Upgrading to v1.2.0
 
 Regenerate your client and change assignments for arrays of 64-bit integers from
